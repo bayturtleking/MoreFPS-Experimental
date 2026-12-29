@@ -1,6 +1,7 @@
-**MoreFPS : 1.7.0BETA2 released to experimental branch**
+1.7BETA2.1
+* Minor fixes, including making health bars not stay after death
 
-Compared to 1.7.0BETA1:
+1.7BETA2
 * New optimizations
 * New config defaults (delete config for new defaults)
 * New "auto tuna" feature that automatically changes your settings/configs and gives recommendations based on your PC and performance
